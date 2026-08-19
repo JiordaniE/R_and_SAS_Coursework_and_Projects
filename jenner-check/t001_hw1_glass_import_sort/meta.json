@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_hw1_glass_import_sort",
+  "source_file": "Homework1.sas",
+  "source_blob_sha": "0aab80163f0c2f8118655878609433f2b0761333",
+  "source_commit": "b39ebcf5bcc20fe1e1dbc0bcb6bef195ae0b5adb",
+  "notes": "Homework 1, Question 2: PROC IMPORT of a glass-identification CSV, PROC SORT by Ba, PROC PRINT. The remote URL FILENAME/PROC IMPORT was swapped for an inline DATALINES block (15 rows) matching the UCI Glass Identification schema (Id/RI/Na/Mg/Al/Si/K/Ca/Ba/Fe/Type); SORT/PRINT logic unchanged."
+}

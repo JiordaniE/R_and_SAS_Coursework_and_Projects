@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_hw4_garment_regression",
+  "source_file": "Homework 4.sas",
+  "source_blob_sha": "f0ba2284b568d95aff7c5d529661eb5a431826fd",
+  "source_commit": "b39ebcf5bcc20fe1e1dbc0bcb6bef195ae0b5adb",
+  "notes": "Homework 4, Questions 3-7: PROC SORT and PROC MEANS by day, a DATA-step cleanup pass (department spelling fix + per-day WIP imputation), PROC CORR, PROC SGPLOT scatter, and a PROC GLM simple linear regression with diagnostic plots. The remote-URL CSV import was swapped for an inline DATALINES block (20 rows) matching the UCI Garment Employee Productivity schema; all downstream logic unchanged."
+}

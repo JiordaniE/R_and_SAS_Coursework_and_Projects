@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_hw3_sgplot_sgpanel",
+  "source_file": "Homework3.sas",
+  "source_blob_sha": "85d42f713dde0c6214a6416d52dbc8e5808a5b7a",
+  "source_commit": "b39ebcf5bcc20fe1e1dbc0bcb6bef195ae0b5adb",
+  "notes": "Homework 3, Questions 6-8: a clustered VBAR, a solidity histogram with a kernel density overlay, and a PROC SGPANEL faceted by Class with the same histogram+density. Same inline DATALINES sample as t002/t003; SGPLOT/SGPANEL calls unchanged."
+}
