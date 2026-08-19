@@ -1,0 +1,75 @@
+          The GLM Procedure          
+
+Number of Observations Read        25
+Number of Observations Used        25
+
+                            The GLM Procedure                             
+                       Dependent Variable: poverty                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   1       127.01746    127.01746     39.49    <.0001
+Error                  23        73.97294      3.21621                    
+Corrected Total        24       200.99040                                 
+
+R-Square  Coeff Var  Root MSE  Poverty Mean
+--------  ---------  --------  ------------
+0.631958   14.37926  1.793381     12.472000
+
+Source           DF  Type I SS  Mean Square   F Value    Pr > F
+---------  --------  ---------  -----------  --------  --------
+Education         1  127.01746    127.01746     39.49    <.0001
+
+Source           DF  Type III SS  Mean Square   F Value    Pr > F
+---------  --------  -----------  -----------  --------  --------
+Education         1    127.01746    127.01746     39.49    <.0001
+
+                  Parameter Estimates                  
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------------  --------  --------
+Intercept  83.44870        11.29992      7.38    <.0001
+Education  -0.79635         0.12672     -6.28    <.0001
+
+          The GLM Procedure          
+
+Number of Observations Read        25
+Number of Observations Used        25
+
+                            The GLM Procedure                             
+                       Dependent Variable: poverty                        
+
+Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+---------------  --------  --------------  -----------  --------  --------
+Model                   4       178.91128     44.72782     40.52    <.0001
+Error                  20        22.07912      1.10396                    
+Corrected Total        24       200.99040                                 
+
+R-Square  Coeff Var  Root MSE  Poverty Mean
+--------  ---------  --------  ------------
+0.890148    8.42442  1.050693     12.472000
+
+Source           DF  Type I SS  Mean Square   F Value    Pr > F
+---------  --------  ---------  -----------  --------  --------
+Income            1  143.39807    143.39807    129.89    <.0001
+Education         1   30.52503     30.52503     27.65    <.0001
+Governor          1    0.14668      0.14668      0.13    0.7193
+EmpRt             1    4.84149      4.84149      4.39    0.0492
+
+Source           DF  Type III SS  Mean Square   F Value    Pr > F
+---------  --------  -----------  -----------  --------  --------
+Income            1      8.66687      8.66687      7.85    0.0110
+Education         1      9.94241      9.94241      9.01    0.0071
+Governor          1      0.02836      0.02836      0.03    0.8743
+EmpRt             1      4.84149      4.84149      4.39    0.0492
+
+                  Parameter Estimates                  
+
+Parameter  Estimate  Standard Error   t Value  Pr > |t|
+---------  --------  --------------  --------  --------
+Intercept  62.35392         7.57938      8.23    <.0001
+Income     -0.00011         0.00004     -2.80    0.0110
+Education  -0.33262         0.11083     -3.00    0.0071
+Governor    0.12603         0.78636      0.16    0.8743
+EmpRt      -0.21616         0.10322     -2.09    0.0492
+

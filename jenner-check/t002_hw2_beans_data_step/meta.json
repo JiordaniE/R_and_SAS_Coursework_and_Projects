@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_hw2_beans_data_step",
+  "source_file": "Homework2.sas",
+  "source_blob_sha": "1ee5a20f214204e5dc1326482330c64e30151d1a",
+  "source_commit": "b39ebcf5bcc20fe1e1dbc0bcb6bef195ae0b5adb",
+  "notes": "Homework 2, Questions 3-4: DATA step with DROP/RENAME/LABEL/WHERE plus a computed Average and a conditional Round bucket, then PROC SORT descending and PROC PRINT LABEL. The xlsx PROC IMPORT source was swapped for an inline DATALINES block (20 rows) matching the UCI Dry Bean Dataset schema; DATA/SORT/PRINT logic unchanged, including the author's original 'SEEKER' class-name spelling in the WHERE clause."
+}

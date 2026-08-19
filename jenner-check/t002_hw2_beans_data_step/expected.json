@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-19T07:00:00Z",
+  "_captured_run_id": "r_a42843c31bff478d9ff033166ed341e8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Beans1 (16 rows, 12 columns).",
+    "NOTE: Wrote SortedBeans1 (16 rows, 12 columns).",
+    "NOTE: PROC PRINT completed: 16 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_econometrics_glm_regression",
+  "source_file": "Econometrics I Project .sas",
+  "source_blob_sha": "3e3a9c64f42cfca6736e6f855091e854ea05a640",
+  "source_commit": "b39ebcf5bcc20fe1e1dbc0bcb6bef195ae0b5adb",
+  "notes": "Econometrics I simple/multiple regression project: PROC SGPLOT histograms and a REG scatter, a simple PROC GLM regression of Poverty on Education, and a multiple PROC GLM regression of Poverty on Income/Education/Governor/EmpRt with CLPARM CLI. The xlsx source was swapped for an inline DATALINES block (25 states) built to the script's own column names (Income/Education/Poverty/Governor/EmpRt); SGPLOT/GLM calls unchanged."
+}
